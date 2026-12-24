@@ -1,0 +1,4 @@
+sku,name,currency,unit_non_ad_cost,cost_complete,cost_as_of,content_language,verified_facts
+PB-20K,演示充电宝,CNY,70,true,2026-12-23,zh-CN,标称容量 20000mAh|包装含充电线，不含充电器
+BAG-30,演示保温包,CNY,55,true,2026-12-23,zh-CN,容量 30L|尺寸 40×30×25cm
+NEW-01,待核算新品,CNY,,false,,zh-CN,

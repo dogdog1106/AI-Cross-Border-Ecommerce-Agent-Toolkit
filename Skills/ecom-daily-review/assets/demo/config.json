@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "store_id": "DEMO-STORE",
+  "platform": "generic",
+  "currency": "CNY",
+  "timezone": "Asia/Shanghai",
+  "attribution_note": "虚构演示数据：同日归因；假设成本已按折后成交价核算，库存日均取近30天。非真实店铺业绩。",
+  "demo": true,
+  "thresholds": {"min_clicks": 30, "min_orders": 3, "stock_buffer_days": 3}
+}

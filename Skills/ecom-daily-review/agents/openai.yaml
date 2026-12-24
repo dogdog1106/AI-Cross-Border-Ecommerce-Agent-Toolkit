@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨境电商每日巡检"
+  short_description: "读取本地广告、库存与评论报表，生成每日巡检、优先待办和事实型文案草稿"
+  default_prompt: "使用 $ecom-daily-review 检查我提供的店铺报表，生成中文巡检报告、待办和商品文案修改草稿。"

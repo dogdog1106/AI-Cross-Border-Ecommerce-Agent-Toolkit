@@ -1,0 +1,4 @@
+date,sku,available_units,avg_daily_units,lead_time_days
+2026-12-23,PB-20K,12,6,7
+2026-12-23,BAG-30,150,5,7
+2026-12-23,NEW-01,0,0,5

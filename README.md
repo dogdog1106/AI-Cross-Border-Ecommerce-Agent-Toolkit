@@ -1,5 +1,15 @@
 # AI Cross Border Ecommerce Agent Toolkit
 
+> **新增：可执行的每日巡检 Skill（本地报表版）**
+>
+> [Skills/ecom-daily-review/SKILL.md](Skills/ecom-daily-review/SKILL.md) 可独立安装，读取广告、库存、评论 CSV，输出中文 HTML/Markdown 日报、待办与事实型文案补充草稿。无需 API key，使用 Node.js 22+，无第三方依赖。当前不拉取平台数据、不修改后台，也未配置定时任务。
+>
+> 演示：`node Skills/ecom-daily-review/scripts/inspect.mjs --input Skills/ecom-daily-review/assets/demo --date 2026-12-23 --out ops-reports`
+>
+> 测试：`node --test Skills/ecom-daily-review/scripts/inspect.test.mjs`
+>
+> 业务数据格式见 [数据契约](Skills/ecom-daily-review/references/data-contract.md)。演示为虚构数据；默认阈值只是复核提醒条件。
+
 **AI 跨境电商运营智能体工具箱** · *Turn cross-border ecommerce SOPs into reusable AI Agent workflows.*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)

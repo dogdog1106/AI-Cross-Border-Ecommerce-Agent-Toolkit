@@ -30,6 +30,11 @@ uploads/
 # 样本数据需入库（用于验证环境、复现案例、核对预期结果）
 !Agents/**/samples/*.csv
 !Agents/**/examples/*.csv
+!Skills/ecom-daily-review/assets/demo/*.csv
+
+# 每日巡检本地业务数据与报告
+ops-data/
+ops-reports/
 
 # ---- 生成物 ----
 output/
